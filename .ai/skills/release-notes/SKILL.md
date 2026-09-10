@@ -38,10 +38,12 @@ Repo names, registry package names, and section titles differ — use this table
 | GenericSuite BaseCamp App | genericsuite-basecamp-app | — | — | If changed |
 | GenericSuite Gitops | genericsuite-gitops | — | — | If changed |
 | GenericSuite App Maker (GSAM) | genericsuite-app-maker | — | — | If changed |
-| GenericSuite ASDT | genericsuite-asdt-be | PyPI | `genericsuite_asdt` | If changed |
-| GenericSuite CodeGen | genericsuite-codegen | — | — | If changed |
-| GenericSuite Mobile | genericsuite-mobile | — | — | If changed |
-| GenericSuite AI Agent Skills | genericsuite-skills | — | — | If changed |
+| GenericSuite ASDT | genericsuite-asdt-be | — (not published, by design) | — | If changed |
+| GenericSuite Mobile | genericsuite-mobile | Pub.dev | `genericsuite_mobile` | If changed |
+| GenericSuite Mobile ExampleApp | genericsuite-mobile-exampleapp | — | — | If changed |
+| GenericSuite Code Generation AI Skills | genericsuite-skills | — | — | If changed |
+| GenericSuite Security AI Skills | genericsuite-security | — | — | If changed |
+| GenericSuite CodeGen | genericsuite-codegen | — | — | **No — private repo, exclude from public release docs** |
 
 All repos live at `https://github.com/tomkat-cr/<submodule-name>`. The Superproject section uses the root `CHANGELOG.md` and repo `tomkat-cr/genericsuite`; its latest version provides the suggested edition name.
 
@@ -91,8 +93,9 @@ For each included package:
    ```bash
    npm view <registry-name> version                       # NPM packages
    curl -s https://pypi.org/pypi/<registry-name>/json | jq -r .info.version   # PyPI packages
+   curl -s https://pub.dev/api/packages/<package_name> | jq -r .latest.version   # Pub.dev packages
    ```
-   Package URL patterns: `https://www.npmjs.com/package/<name>/v/<version>` and `https://pypi.org/project/<name>/<version>/`
+   Package URL patterns: `https://www.npmjs.com/package/<name>/v/<version>`, `https://pypi.org/project/<name>/<version>/`, and `https://pub.dev/packages/<name>/versions/<version>`
 
 **Report any mismatch** (CHANGELOG version ≠ published version ≠ tag) to the user before continuing.
 
@@ -119,10 +122,16 @@ Using the finished changelog as input, run the prompt in [templates/social-media
 Each blog post must end with the release-notes link:
 `Read more about these features and improvements in the [release notes](https://genericsuite.carlosjramirez.com/Releases/GS_Release_{release_date}_Changelog)` (Spanish: `Lee más sobre estas características y mejoras en las [notas de la versión](...)`).
 
-### Phase 5 — Image generation prompts
+### Phase 5 — Image generation prompts and video generation procedure
+
+### Phase 5.1 — Image generation prompts
 
 Fill the two prompts (artistic + photorealistic) in [templates/image-prompts.md](templates/image-prompts.md) with the **English LinkedIn summary**, and append them to `GS_Release_{release_date}_Prompts.md`. The user generates the images externally (ChatGPT, Flux, Nano Banana). Expected filenames: `GS_Release_{release_date}_Image_{n}A.png`, `..._1B.png`, etc., placed in `packages/genericsuite-basecamp/mkdocs_root/en/Releases/images/`. Reference the chosen image at the top of the changelog:
 `![GS_Release_{release_date}_Image_1A.png](./images/GS_Release_{release_date}_Image_1A.png)`
+
+### Phase 5.1 — Video generation procedure
+
+Append the procedure in [templates/video-generation-procedure.md](templates/video-generation-procedure.md) to `GS_Release_{release_date}_Prompts.md` to generate the English and Spanish videos and publish them on YouTube. The user will generate the videos externally (NotebookLLM and DaVinci Resolve).
 
 ### Phase 6 — Publish into Basecamp
 
@@ -155,6 +164,8 @@ For the manual publication steps that follow (WordPress, Medium, X, LinkedIn, po
 
 ## Common Mistakes
 
+- **Including `genericsuite-codegen`**: it is a private repository. Never include it in a public release changelog, package-count claims, or social media summaries, even if its CHANGELOG has a dated version newer than the last GS release.
+- **Expecting `genericsuite-asdt-be` on PyPI**: it does not have a PyPI package and never will, by design. Don't flag its Package/registry condition as a gate failure — treat it like any other non-registry package (omit the "Package:" bullet in its changelog section, no PyPI check in Phase 0/1).
 - **Registry name ≠ repo name**: `genericsuite-fe` publishes to NPM as `genericsuite`; `genericsuite-fe-ai` as `genericsuite-ai`; `genericsuite-be` publishes to PyPI as `genericsuite`. Always use the package table.
 - **Different packages have different versions** in the same release (e.g. FE 1.2.0, BE 0.3.0). Never assume one release version number.
 - **Including `[Unreleased]` sections** — the release changelog only carries dated, published versions.

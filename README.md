@@ -1,5 +1,7 @@
 # GenericSuite (GS)
 
+![GS Superproject Banner](./assets/GS_Superproject_banner_010.png)
+
 **GenericSuite (GS)** is a comprehensive, modular development framework designed to accelerate the creation of AI-powered applications. It provides a robust foundation of reusable packages, tools, and AI-driven workflows for both frontend and backend development.
 
 ## 🚀 Key Features
@@ -24,6 +26,7 @@
 | [genericsuite-mobile](https://github.com/tomkat-cr/genericsuite-mobile) | GenericSuite core for mobile apps using Flutter. |
 | [genericsuite-mobile-exampleapp](https://github.com/tomkat-cr/genericsuite-mobile-exampleapp) | GenericSuite example mobile app. |
 | [genericsuite-skills](https://github.com/tomkat-cr/genericsuite-skills) | A collection of AI skills and tools for code generation, evaluation, and automation. |
+| [genericsuite-security](https://github.com/tomkat-cr/genericsuite-security) | A collection of AI skills and tools for security analysis, vulnerability scanning, and policies enforcement. |
 | [genericsuite-gitops](https://github.com/tomkat-cr/genericsuite-gitops) | Infrastructure as Code (IaC) and DevOps automation tools. |
 | [genericsuite-app-maker](https://github.com/tomkat-cr/genericsuite-app-maker) | AI tool to enhance the software development ideation and test AI models, LLM providers and its features. |
 | [genericsuite-asdt-be](https://github.com/tomkat-cr/genericsuite-asdt-be) | provides a team of autonomous entities designed to solve software development problems using AI to make decisions, learn from interactions, and adapt to changing conditions without human intervention. |

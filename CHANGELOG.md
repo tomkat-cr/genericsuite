@@ -17,6 +17,13 @@ This project adheres to [Semantic Versioning](http://semver.org/) and [Keep a Ch
 ### Security
 
 
+## [Unreleased] - YYYY-MM-DD
+
+### Added
+- Video generation instructions to the release-notes skill [GS-191].
+- GS Superproject Banner image to the README.md file [GS-327].
+
+
 ## [1.0.0] - 2026-08-30
 
 ### Added

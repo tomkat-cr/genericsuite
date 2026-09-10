@@ -206,6 +206,11 @@ releases-work/
 .cursor
 .gemini
 .devin
+
 # These are tracked pointer files
 AGENTS.md
 GEMINI.md
+
+# Temporary files
+tmp/
+.vscode/launch.json

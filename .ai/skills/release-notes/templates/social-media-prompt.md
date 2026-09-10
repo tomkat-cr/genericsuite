@@ -64,3 +64,14 @@ Your output should be structured as follows:
 - Append the release-notes link at the end of each blog post:
   - English: `Read more about these features and improvements in the [release notes](https://genericsuite.carlosjramirez.com/Releases/GS_Release_{release_date}_Changelog)`
   - Spanish: `Lee más sobre estas características y mejoras en las [notas de la versión](https://genericsuite.carlosjramirez.com/Releases/GS_Release_{release_date}_Changelog)`
+- For LinkedIn post, include the following publishing day/hour suggestions:
+  * Tuesday (09:00 - 10:30 AM GMT-5): The peak of technical attention. Developers and architects review LinkedIn after clearing their emails from Monday.
+  * Wednesday (10:00 AM - 12:00 PM GMT-5): The best day for "Thought Leadership" (leadership of thought). Ideal for talking about architecture and high-level decisions.
+  * Thursday (01:00 PM - 03:00 PM GMT-5): The perfect time for trends and innovation (AI/LLM), when people seek inspiration to close the week."
+- For X post, include the following publishing day/hour suggestions:
+  * Wednesday	| Peak |	9:00 AM – 2:00 PM	EST | Mid-week deep dives, tutorials, and threads 
+  * Tuesday	| Excellent |	9:00 AM – 11:00 AM EST | High-impact thought leadership and key announcements 
+- For Medium post (with a copy of the blog post), include the following publishing day/hour suggestions:
+  * Tuesday (7:00 AM – 10:00 AM EST) | High (Peak) | Business Analysis and Technical Deep Dives.
+- For Youtube post, include the following publishing day/hour suggestions:
+  * Wednesday, 4 PM EST
