@@ -46,3 +46,6 @@
 [submodule "packages/genericsuite-security"]
 	path = packages/genericsuite-security
 	url = https://github.com/tomkat-cr/genericsuite-security.git
+[submodule "packages/genericsuite-subscriptions"]
+	path = packages/genericsuite-subscriptions
+	url = https://github.com/tomkat-cr/genericsuite-subscriptions.git

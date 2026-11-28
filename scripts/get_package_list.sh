@@ -20,4 +20,5 @@ export PACKAGE_LIST=(
     "genericsuite-skills"
     "genericsuite-security"
     "genericsuite-codegen"
+    "genericsuite-subscriptions"
 )
